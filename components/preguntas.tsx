@@ -49,7 +49,7 @@ export default function Preguntas() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="py-12 md:py-20 border-t border-gray-800">
           <div className="max-w-3xl mx-auto text-center pb-12 md:pb-2">
-            <h2 className="h2 mb-4" id="preguntas">
+            <h2 className="text-4xl font-bold mb-4" id="preguntas">
               Preguntas Frecuentes
             </h2>
           </div>

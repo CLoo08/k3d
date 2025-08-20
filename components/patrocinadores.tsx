@@ -42,7 +42,7 @@ const Patrocinadores = () => {
         <div className="py-2 md:py-8 border-t border-gray-800">
           <div className="mx-auto max-w-2xl sm:py-16 lg:max-w-96 lg:py-2"> {/* Ajustamos el padding vertical aquí también */}
             <div className="max-w-3xl mx-auto text-center"> {/* Ajustamos el padding vertical aquí también */}
-              <h2 className="text-3xl md:text-4xl lg:text-5xl mb-2" id="patrocinadores">
+              <h2 className="text-4xl font-bold md:text-4xl lg:text-5xl mb-2" id="patrocinadores">
                   Patrocinadores
               </h2>
 

@@ -5,7 +5,7 @@ export default function Inscripcion() {
         <div className="py-2 md:py-1 border-t border-gray-800">
           <div className="mx-auto max-w-2xl sm:py-8 lg:max-w-none lg:py-16">
             <div className="max-w-3xl mx-auto text-center pb-6 md:pb-8"> 
-              <h2 className="h2 mb-2" id='premios'>Formulario de Inscripción</h2>
+              <h2 className="text-4xl font-bold mb-2" id='premios'>Formulario de Inscripción</h2>
             </div>
             <div className="text-center">
               <a

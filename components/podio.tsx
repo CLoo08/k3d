@@ -13,7 +13,7 @@ const Podium = () => {
       <div className="py-4 md:py-6 border-t border-gray-800">
         <div className="mx-auto max-w-2xl py-12 sm:py-8 lg:max-w-none lg:py-10"> {/* Ajustamos el padding vertical aquí también */}
           <div className="max-w-3xl mx-auto text-center pb-6 md:pb-10"> {/* Ajustamos el padding vertical aquí también */}
-            <h2 className="text-3xl md:text-4xl lg:text-5xl mb-4" id='premios'>Premios</h2>
+            <h2 className="text-4xl font-bold md:text-4xl lg:text-5xl mb-4" id='premios'>Premios</h2>
           </div>
 
             <div className="mt-6 space-y-12 lg:grid lg:grid-cols-3 lg:gap-x-6 lg:space-y-0">

@@ -12,7 +12,7 @@ export default function Zigzag() {
           {/* Section header */}
           <div className="max-w-3xl mx-auto text-center pb-12 md:pb-16">
             <div className="inline-flex text-base font-semibold py-1 px-3 m-2 text-black bg-yellow-500 rounded-full mb-4">Transformando la imaginación en realidad</div>
-            <h1 className="h2 mb-4" id='formato'>Formato de la Competencia</h1>
+            <h1 className="text-4xl font-bold mb-4" id='formato'>Formato de la Competencia</h1>
             {/*<p className="text-xl text-gray-400">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit laborum — semper quis lectus nulla.</p>*/}
           </div>
 

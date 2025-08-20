@@ -25,12 +25,12 @@ export default function Hero() {
 
           {/* Section header */}
           <div className="max-w-3xl mx-auto text-center pb-12 md:pb-4">
-          <h1 className="h1 mb-10 text-white" id='inicio'> King of <span className="text-yellow-500">3D Modeling</span></h1>   
+          <h1 className="text-5xl font-bold mb-10 text-white" id='inicio'> King of <span className="text-yellow-500">3D Modeling</span></h1>   
             <p className="text-lg text-gray-400 mb-auto">Este torneo será un enfrentamiento de todos contra todos, 
             <br></br>
             donde cada participante buscará reclamar ser el primer
             <br></br>
-            <strong className='h3 text-yellow-500'>"King of <span className="text-yellow-500">3D Modeling </span>Champion"</strong></p>          
+            <strong className='text-3xl text-yellow-500'>"King of <span className="text-yellow-500">3D Modeling </span>Champion"</strong></p>          
           </div>
 
           <ModalVideo            
