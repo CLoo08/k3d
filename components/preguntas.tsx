@@ -5,11 +5,7 @@ export default function Preguntas() {
   const [expandedIndex, setExpandedIndex] = useState<number | null>(null);
 
   const toggleQuestion = (index: number) => {
-    if (expandedIndex === index) {
-      setExpandedIndex(null);
-    } else {
-      setExpandedIndex(index);
-    }
+    setExpandedIndex((prevIndex) => (prevIndex === index ? null : index));
   };
 
   const preguntasRespuestas = [
@@ -50,66 +46,51 @@ export default function Preguntas() {
 
  return (
   <section>
-    <div className="max-w-6xl mx-auto px-4 sm:px-6">
-      <div className="py-12 md:py-20 border-t border-gray-800">
-        <div className="max-w-3xl mx-auto text-center pb-12 md:pb-2">
-          <h2 className="h2 mb-4" id='preguntas'>Preguntas Frecuentes</h2>
-        </div>
-
-        {/*<dl className='mt-2 divide-y divide-slate-100'>
-          <details className='group py-4 marker:content-[""]'>
-            <summary className='flex w-full cursor-pointer select-none justify-between text-left text-base font-semibold leading-7 text-white group-open:text-yellow-300 [&::-webkit-details-marker]:hidden'>
-              AAAAAAAAAAAA
-            </summary>
-              <div className='pb-6 pt-6'>
-                <div className='prose prose-slate max-w-none prose-a:font-semibold prose-a:text-indigo-600 hover:prose-a:text-indigo-500'>
-                  <p>
-                    "HOLA"
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
+        <div className="py-12 md:py-20 border-t border-gray-800">
+          <div className="max-w-3xl mx-auto text-center pb-12 md:pb-2">
+            <h2 className="h2 mb-4" id="preguntas">
+              Preguntas Frecuentes
+            </h2>
+          </div>
+          {/* Preguntas y respuestas */}
+          <div className="max-w-4xl mx-auto">
+            {preguntasRespuestas.map((item, index) => (
+              <div
+                key={index}
+                className={`border-slate-300 rounded shadow mb-2 transition-all ${
+                  expandedIndex === index ? 'open' : ''
+                }`}
+              >
+                <button
+                  onClick={() => toggleQuestion(index)}
+                  className={`flex justify-between w-full text-xl font-semibold p-6 focus:outline-none ${
+                    expandedIndex === index ? 'text-yellow-500' : ''
+                  }`}
+                  style={{ textAlign: 'left' }}
+                >
+                  {item.pregunta}
+                  <span className="text-gray-600">{expandedIndex === index ? '-' : '+'}</span>
+                </button>
+                <div
+                  className={`answer ${expandedIndex === index ? 'open' : ''}`}
+                  style={{
+                    maxHeight: expandedIndex === index ? '500px' : '0',
+                    transition: '0.3s ease-in-out',
+                    overflow: 'hidden',
+                    marginLeft: '30px',
+                    marginRight: '30px',
+                  }}
+                >
+                  <p className="text-white-700" style={{ whiteSpace: 'pre-wrap' }}>
+                    {item.respuesta}
                   </p>
                 </div>
               </div>
-          </details>
-        </dl>*/}
-
-        {/* Preguntas y respuestas */}
-        <div className="max-w-4xl mx-auto">
-          {preguntasRespuestas.map((item, index) => (
-            <div
-              key={index}
-              className={`border-slate-300 rounded shadow mb-2 ${
-                expandedIndex === index ? 'open' : ''
-              }`}
-            >
-              <button
-                onClick={() => toggleQuestion(index)}
-                className={`flex justify-between w-full text-xl font-semibold p-6 focus:outline-none ${
-                  expandedIndex === index ? 'text-yellow-500' : ''
-                }`}
-                style={{ textAlign: 'left' }}
-                
-              >
-                {item.pregunta}
-                <span className="text-gray-600">{expandedIndex === index ? '-' : '+'}</span>
-              </button>
-              <div
-                className={`answer ${expandedIndex === index ? 'open' : ''}`}
-                style={{
-                  maxHeight: expandedIndex === index ? '500px' : '0',
-                  transition: 'max-height 0.2s ease-in-out',
-                  overflow: 'hidden',
-                  marginLeft: '30px',
-                  marginRight: '30px',
-                }}
-              >
-                <p className="text-white-700" style={{ whiteSpace: 'pre-wrap' }}>
-                  {item.respuesta}
-                </p>
-              </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 );
 }
