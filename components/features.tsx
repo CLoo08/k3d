@@ -48,7 +48,7 @@ export default function Features() {
                   stroke="currentColor"
                   stroke-linecap="round"
                   stroke-linejoin="round"
-                  stroke-width="32"
+                  strokeWidth="32"
                   d="M448 341.37V170.61A32 32 0 00432.11 143l-152-88.46a47.94 47.94 0 00-48.24 0L79.89 143A32 32 0 0064 170.61v170.76A32 32 0 0079.89 369l152 88.46a48 48 0 0048.24 0l152-88.46A32 32 0 00448 341.37z"
                   transform="scale(0.7) translate(90, 90)"
                   />
@@ -58,7 +58,7 @@ export default function Features() {
                   stroke="currentColor"
                   stroke-linecap="round"
                   stroke-linejoin="round"
-                  stroke-width="32"
+                  strokeWidth="32"
                   d="M69 153.99l187 110 187-110M256 463.99v-200" 
                   transform="scale(0.7) translate(90, 90)"
                   />
@@ -105,7 +105,7 @@ export default function Features() {
               <div className="relative flex flex-col items-center" data-aos="fade-up" data-aos-delay="400" data-aos-anchor="[data-aos-id-blocks]">
                 <div className="w-16 h-16 rounded-full bg-yellow-500 flex items-center justify-center mb-4">
                   <svg className="w-[30px] h-[30px]  text-gray-800 dark:text-black" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="14" height="20" fill="none" viewBox="0 0 14 20">
-                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7a3 3 0 0 1 3-3M5 19h4m0-3c0-4.1 4-4.9 4-9A6 6 0 1 0 1 7c0 4 4 5 4 9h4Z"
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" strokeWidth="2" d="M4 7a3 3 0 0 1 3-3M5 19h4m0-3c0-4.1 4-4.9 4-9A6 6 0 1 0 1 7c0 4 4 5 4 9h4Z"
                     />
                   </svg>
                 </div>
@@ -117,7 +117,7 @@ export default function Features() {
               <div className="relative flex flex-col items-center" data-aos="fade-up" data-aos-delay="500" data-aos-anchor="[data-aos-id-blocks]">
               <div className="w-16 h-16 rounded-full bg-yellow-500 flex items-center justify-center mb-4">
                 <svg className="w-6 h-6 text-gray-800 dark:text-black" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 14">
-                  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" strokeWidth="2">
                     <path d="M10 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/>
                     <path d="M10 13c4.97 0 9-2.686 9-6s-4.03-6-9-6-9 2.686-9 6 4.03 6 9 6Z"/>
                   </g>
